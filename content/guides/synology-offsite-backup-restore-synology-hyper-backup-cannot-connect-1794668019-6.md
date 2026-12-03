@@ -31,8 +31,6 @@ Create a small test task to the same vault using a new folder name. If it connec
 
 ## Rollback and recovery
 
-Before changing task settings, export the task configuration. If a new test task succeeds but the original still fails, remove only the broken task and recreate it, keeping the existing backup data intact. If you are unsure which change caused the failure, revert the last network or credential edit and retest. For guided diagnosis of this **synology hyper backup cannot connect** error,
+Before changing task settings, export the task configuration. If a new test task succeeds but the original still fails, remove only the broken task and recreate it, keeping the existing backup data intact. If you are unsure which change caused the failure, revert the last network or credential edit and retest. For guided diagnosis of this **synology hyper backup cannot connect** error, [ask for help](/#consult).
 
 ![A Synology backup task and a restored sample folder](/images/service-detail-960.webp "Synology backup restore verification")
-
-[Ask for help](/#consult).

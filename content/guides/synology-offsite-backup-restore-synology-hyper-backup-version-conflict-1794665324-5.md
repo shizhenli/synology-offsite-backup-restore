@@ -29,8 +29,6 @@ Restore the same version to a new shared folder instead of the original. If that
 
 ## Rollback and recovery note
 
-Before applying any overwrite, rename the live share or copy it aside. If the restore produces unexpected results, you can rename the original back and retain the restored copy for comparison. For controlled diagnosis of your specific vault,
+Before applying any overwrite, rename the live share or copy it aside. If the restore produces unexpected results, you can rename the original back and retain the restored copy for comparison. For controlled diagnosis of your specific vault, [ask for help](/#consult).
 
 ![A Synology backup task and a restored sample folder](/images/service-detail-960.webp "Synology backup restore verification")
-
-[Ask for help](/#consult).

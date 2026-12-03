@@ -31,8 +31,6 @@ After freeing space by adjusting retention or removing a confirmed orphaned vers
 
 Before deleting any version, verify you can restore a test file from the latest good version. If deletion was accidental, restore from an earlier retained version or re-enable a previous retention setting. Keep one known-good version until the next backup completes.
 
-If the destination remains full after these checks,
+If the destination remains full after these checks, [ask for help](/#consult) to review the vault configuration.
 
 ![A Synology backup task and a restored sample folder](/images/service-detail-960.webp "Synology backup restore verification")
-
-[Ask for help](/#consult) to review the vault configuration.

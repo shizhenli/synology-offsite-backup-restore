@@ -24,8 +24,6 @@ Create a new temporary backup task pointing to the same offsite vault, but do no
 ## Rollback and recovery note
 Before deleting or rebuilding anything, export the task configuration and copy the vault's .index files to a local folder. If the index is damaged, use Hyper Backup's restore function to restore the latest version to a temporary share. If restore succeeds, the backup data is intact and only the index needs rebuilding. If restore fails, treat the backup as incomplete and create a new offsite task after verifying the source data.  
 
-After any repair, rerun the **synology backup integrity check** and confirm it completes without errors. For guided diagnosis of a persistent damaged index,
+After any repair, rerun the **synology backup integrity check** and confirm it completes without errors. For guided diagnosis of a persistent damaged index, [ask for help](/#consult).
 
 ![A Synology backup task and a restored sample folder](/images/service-detail-960.webp "Synology backup restore verification")
-
-[Ask for help](/#consult).

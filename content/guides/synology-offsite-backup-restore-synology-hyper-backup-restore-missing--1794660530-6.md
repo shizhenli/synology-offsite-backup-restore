@@ -35,8 +35,6 @@ Restore a single known file from the same version to a temporary folder. If it a
 
 Keep the original restore target until verification passes. If the test fails, restore again from the newest version to a fresh folder rather than overwriting.
 
-If the index check fails,
+If the index check fails, [ask for help](/#consult) before making changes.
 
 ![A Synology backup task and a restored sample folder](/images/service-detail-960.webp "Synology backup restore verification")
-
-[Ask for help](/#consult) before making changes.

@@ -31,8 +31,6 @@ Create a small test restore to a local folder using the same credential. A succe
 
 ## Rollback and recovery
 
-Do not delete the vault or task. Locate the original encryption password or key file from your records; without it, the data cannot be decrypted. If it is lost, keep the vault intact and seek guided recovery before any changes. For a controlled diagnosis,
+Do not delete the vault or task. Locate the original encryption password or key file from your records; without it, the data cannot be decrypted. If it is lost, keep the vault intact and seek guided recovery before any changes. For a controlled diagnosis, [ask for help](/#consult).
 
 ![A Synology backup task and a restored sample folder](/images/service-detail-960.webp "Synology backup restore verification")
-
-[Ask for help](/#consult).

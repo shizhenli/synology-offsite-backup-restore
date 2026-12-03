@@ -31,8 +31,6 @@ Before applying anything, restore a single affected file to a temporary folder. 
 
 If you must overwrite the live share, first rename the current share or copy it to a temporary location. Then restore the backup version. If the result is not what you expect, rename the original share back. Never delete the live share before a verified restore.
 
-If these checks do not resolve the conflict,
+If these checks do not resolve the conflict, [ask for help](/#consult) with the version timestamp and the live file dates.
 
 ![A Synology backup task and a restored sample folder](/images/service-detail-960.webp "Synology backup restore verification")
-
-[Ask for help](/#consult) with the version timestamp and the live file dates.

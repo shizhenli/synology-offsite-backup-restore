@@ -29,8 +29,6 @@ If the index is corrupted, you can often recover by restoring from an earlier ba
 
 ## When to Seek Help
 
-If these steps don't resolve the issue,
+If these steps don't resolve the issue, [ask for help](/#consult) for a guided diagnosis.
 
 ![A Synology backup task and a restored sample folder](/images/service-detail-960.webp "Synology backup restore verification")
-
-[Ask for help](/#consult) for a guided diagnosis.

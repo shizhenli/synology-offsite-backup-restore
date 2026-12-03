@@ -35,8 +35,6 @@ If you need the older version applied, first rename or move the newer live files
 
 Before overwriting anything, create a snapshot or copy of the live share. If the restore produces an unexpected result, you can revert by restoring that snapshot or moving the held files back.
 
-If the conflict persists after these checks,
+If the conflict persists after these checks, [ask for help](/#consult) with your restore log and timestamps.
 
 ![A Synology backup task and a restored sample folder](/images/service-detail-960.webp "Synology backup restore verification")
-
-[Ask for help](/#consult) with your restore log and timestamps.

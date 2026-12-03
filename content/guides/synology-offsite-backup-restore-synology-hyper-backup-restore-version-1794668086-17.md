@@ -29,10 +29,8 @@ Create a new shared folder, for example Restore_Test, and restore only the confl
 
 ## Rollback and recovery note
 
-Before any overwrite, rename the live share or take a snapshot. If the restore removes needed files, you can revert by restoring the renamed share. For a safe path, restore to a new share and merge manually. If you need help deciding,
+Before any overwrite, rename the live share or take a snapshot. If the restore removes needed files, you can revert by restoring the renamed share. For a safe path, restore to a new share and merge manually. If you need help deciding, [ask for help](/#consult).
 
 ![A Synology backup task and a restored sample folder](/images/service-detail-960.webp "Synology backup restore verification")
-
-[Ask for help](/#consult).
 
 Use this **synology hyper backup restore version** check to separate a version conflict from backup damage.

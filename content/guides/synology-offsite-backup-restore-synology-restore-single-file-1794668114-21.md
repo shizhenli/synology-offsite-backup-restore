@@ -29,8 +29,6 @@ Use the file-level browse view to locate one missing file inside the vault. Perf
 
 ## Recovery note
 
-Do not delete the original target until the test restore succeeds. Keep the temporary folder as a rollback copy, then re-run the full restore with the corrected scope. If the file is absent from the vault browse view, treat the backup as incomplete and preserve existing versions before changing the task. For a guided review,
+Do not delete the original target until the test restore succeeds. Keep the temporary folder as a rollback copy, then re-run the full restore with the corrected scope. If the file is absent from the vault browse view, treat the backup as incomplete and preserve existing versions before changing the task. For a guided review, [ask for help](/#consult).
 
 ![A Synology backup task and a restored sample folder](/images/service-detail-960.webp "Synology backup restore verification")
-
-[Ask for help](/#consult).

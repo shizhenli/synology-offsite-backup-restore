@@ -29,8 +29,6 @@ Use Hyper Backup Explorer on a workstation to open the same backup version and n
 
 ## Rollback and recovery note
 
-Before re-running, snapshot or rename the partially restored share so you can roll back if the second attempt overwrites good data. If the verification test still shows missing files after a full-scope restore with adequate space, the backup index may be incomplete; do not delete the vault. For a controlled diagnosis of this **synology restore to different nas** gap,
+Before re-running, snapshot or rename the partially restored share so you can roll back if the second attempt overwrites good data. If the verification test still shows missing files after a full-scope restore with adequate space, the backup index may be incomplete; do not delete the vault. For a controlled diagnosis of this **synology restore to different nas** gap, [ask for help](/#consult).
 
 ![A Synology backup task and a restored sample folder](/images/service-detail-960.webp "Synology backup restore verification")
-
-[Ask for help](/#consult).

@@ -27,8 +27,6 @@ Create a small test share with one text file, add it to a new temporary backup t
 ## Recovery note
 Do not delete the existing versions. Instead, use Hyper Backup's backup explorer to restore a single file from the last known-good version; if that succeeds, the data is intact and only the index needs rebuilding. Keep the failed task disabled until you have verified a restore, so a partial write cannot overwrite good versions.
 
-If the index cannot be rebuilt without risking the vault,
+If the index cannot be rebuilt without risking the vault, [ask for help](/#consult) before deleting anything. A failed **synology backup integrity check failed** result is recoverable when you isolate the index first.
 
 ![A Synology backup task and a restored sample folder](/images/service-detail-960.webp "Synology backup restore verification")
-
-[Ask for help](/#consult) before deleting anything. A failed **synology backup integrity check failed** result is recoverable when you isolate the index first.

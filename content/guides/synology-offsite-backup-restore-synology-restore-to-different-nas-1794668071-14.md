@@ -30,8 +30,6 @@ Create a small test folder with three known files on the source, run a new backu
 ## Rollback note
 Before repeating a restore, snapshot the target share so you can revert a partial or duplicated result. Do not delete the existing vault until the verification test passes.
 
-If the gap persists after these checks,
+If the gap persists after these checks, [ask for help](/#consult) before running further restores. For a **synology restore to different nas**, matching source paths and versions is what closes the gap.
 
 ![A Synology backup task and a restored sample folder](/images/service-detail-960.webp "Synology backup restore verification")
-
-[Ask for help](/#consult) before running further restores. For a **synology restore to different nas**, matching source paths and versions is what closes the gap.

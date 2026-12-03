@@ -29,8 +29,6 @@ Create a new, small test backup task to the same offsite vault using a single fo
 
 ## Recovery and rollback note
 
-If the index is damaged, use Hyper Backup's restore to a temporary folder and compare file counts before overwriting anything. If the backup is incomplete, delete only the affected version and let the next run create a fresh one. Do not delete the entire repository until you have confirmed a restorable copy exists. For persistent **synology backup integrity check failed** errors after these steps,
+If the index is damaged, use Hyper Backup's restore to a temporary folder and compare file counts before overwriting anything. If the backup is incomplete, delete only the affected version and let the next run create a fresh one. Do not delete the entire repository until you have confirmed a restorable copy exists. For persistent **synology backup integrity check failed** errors after these steps, [ask for help](/#consult) before making further changes.
 
 ![A Synology backup task and a restored sample folder](/images/service-detail-960.webp "Synology backup restore verification")
-
-[Ask for help](/#consult) before making further changes.

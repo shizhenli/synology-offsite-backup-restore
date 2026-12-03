@@ -31,8 +31,6 @@ After restoring to the new share, open a few representative files and compare ti
 
 Before overwriting, keep the renamed live share intact until you confirm the restored data is correct. If the restore fails or the wrong version was applied, rename the original share back and remove the partial restore.
 
-If the conflict persists or the version list shows unexpected entries,
+If the conflict persists or the version list shows unexpected entries, [ask for help](/#consult) before making further changes. For a controlled diagnosis of your **synology hyper backup restore version**, document the version timestamp, live file timestamp, and share settings first.
 
 ![A Synology backup task and a restored sample folder](/images/service-detail-960.webp "Synology backup restore verification")
-
-[Ask for help](/#consult) before making further changes. For a controlled diagnosis of your **synology hyper backup restore version**, document the version timestamp, live file timestamp, and share settings first.

@@ -33,8 +33,6 @@ Perform a **synology restore single file** using Hyper Backup's single-file rest
 
 ## Rollback note
 
-Before retrying a full restore, keep the current target intact. If the test restore overwrites anything, restore the previous version from the vault to revert. For guided diagnosis,
+Before retrying a full restore, keep the current target intact. If the test restore overwrites anything, restore the previous version from the vault to revert. For guided diagnosis, [ask for help](/#consult).
 
 ![A Synology backup task and a restored sample folder](/images/service-detail-960.webp "Synology backup restore verification")
-
-[Ask for help](/#consult).

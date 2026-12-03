@@ -35,8 +35,6 @@ Perform a **synology restore single file** from the vault to a new, empty test s
 
 Before retrying, snapshot the target share so you can revert if a second restore overwrites good data. If the file is confirmed absent from the vault, treat the backup as incomplete and preserve the current target.
 
-If these checks do not resolve the gap,
+If these checks do not resolve the gap, [ask for help](/#consult).
 
 ![A Synology backup task and a restored sample folder](/images/service-detail-960.webp "Synology backup restore verification")
-
-[Ask for help](/#consult).

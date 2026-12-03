@@ -33,8 +33,6 @@ After restoring, compare file counts between the backup browser and the target s
 
 ## Rollback note
 
-If a partial restore overwrote existing data on the target, restore the previous version of that share from a local snapshot before proceeding. For guided diagnosis,
+If a partial restore overwrote existing data on the target, restore the previous version of that share from a local snapshot before proceeding. For guided diagnosis, [ask for help](/#consult).
 
 ![A Synology backup task and a restored sample folder](/images/service-detail-960.webp "Synology backup restore verification")
-
-[Ask for help](/#consult).

@@ -31,8 +31,6 @@ Create a small test share with one file, back it up to the offsite vault, then m
 
 Decide whether the newer live files should be kept or replaced. If replaced, move them aside first, then retry the **synology hyper backup restore version** selection. After the restore completes, compare the restored folder against your recorded list. If the result is wrong, delete the restored folder and copy your moved-aside files back to roll back.
 
-If the conflict persists after these checks,
+If the conflict persists after these checks, [ask for help](/#consult) with the version timestamp and the live share timestamp.
 
 ![A Synology backup task and a restored sample folder](/images/service-detail-960.webp "Synology backup restore verification")
-
-[Ask for help](/#consult) with the version timestamp and the live share timestamp.

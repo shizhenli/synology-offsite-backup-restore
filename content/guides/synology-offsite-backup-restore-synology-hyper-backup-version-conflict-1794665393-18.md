@@ -29,8 +29,6 @@ Restore the selected version to a new temporary shared folder instead of the liv
 
 ## Safe recovery
 
-Before applying anything to the live share, rename the current share or copy it aside as a rollback point. Then restore the backup version to the original share name. If the result is wrong, rename the preserved copy back. For persistent conflicts,
+Before applying anything to the live share, rename the current share or copy it aside as a rollback point. Then restore the backup version to the original share name. If the result is wrong, rename the preserved copy back. For persistent conflicts, [ask for help](/#consult) with the version timestamps and file differences.
 
 ![A Synology backup task and a restored sample folder](/images/service-detail-960.webp "Synology backup restore verification")
-
-[Ask for help](/#consult) with the version timestamps and file differences.

@@ -29,8 +29,6 @@ After adjusting retention or quota, run the task manually and watch the destinat
 
 ## Rollback Note
 
-Before deleting versions or expanding the vault, export the task configuration. If a retention change causes unexpected version loss, you can restore the previous settings and re-enable versions from the remaining backup set. For guided diagnosis,
+Before deleting versions or expanding the vault, export the task configuration. If a retention change causes unexpected version loss, you can restore the previous settings and re-enable versions from the remaining backup set. For guided diagnosis, [ask for help](/#consult).
 
 ![A Synology backup task and a restored sample folder](/images/service-detail-960.webp "Synology backup restore verification")
-
-[Ask for help](/#consult).

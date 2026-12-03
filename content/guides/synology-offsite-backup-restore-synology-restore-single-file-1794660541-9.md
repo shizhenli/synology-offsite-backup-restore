@@ -27,8 +27,6 @@ Perform a **synology restore single file** from the backup browser to a new test
 ## Rollback and recovery note
 Before retrying, rename or move the existing target folder so the restore writes to a clean location. Do not delete the original backup version. If the single-file test fails, preserve the vault and consult support before making changes.
 
-If these checks do not resolve the gap,
+If these checks do not resolve the gap, [ask for help](/#consult).
 
 ![A Synology backup task and a restored sample folder](/images/service-detail-960.webp "Synology backup restore verification")
-
-[Ask for help](/#consult).

@@ -27,8 +27,6 @@ After restoring to a new folder, compare a few key files between the restored fo
 ## Rollback note
 If you overwrote live files and need to revert, use Snapshot Replication or a recent backup of the live share to recover the previous state. Always keep a copy before forcing an overwrite.
 
-If the conflict persists or you are unsure which version is authoritative,
+If the conflict persists or you are unsure which version is authoritative, [ask for help](/#consult) before proceeding.
 
 ![A Synology backup task and a restored sample folder](/images/service-detail-960.webp "Synology backup restore verification")
-
-[Ask for help](/#consult) before proceeding.

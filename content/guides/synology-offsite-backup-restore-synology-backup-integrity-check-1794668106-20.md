@@ -6,6 +6,7 @@ seo_description: "Troubleshoot a Synology offsite Hyper Backup vault by separati
 keywords:
   - "synology backup integrity check"
 date: 2026-11-28T22:22:13+08:00
+lastmod: 2026-11-29T21:35:48+08:00
 publishDate: 2026-11-28T22:22:13+08:00
 draft: false
 categories:

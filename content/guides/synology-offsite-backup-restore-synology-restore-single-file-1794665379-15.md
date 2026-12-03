@@ -29,8 +29,6 @@ Create a small test file in the source share, run a backup, delete the file, the
 
 ## Rollback note
 
-Do not overwrite the live share until the test restore succeeds. Keep the original data intact, and restore to a separate folder first. If the backup listing itself lacks the files, stop and review the backup task log before making changes. If these checks do not explain the gap,
+Do not overwrite the live share until the test restore succeeds. Keep the original data intact, and restore to a separate folder first. If the backup listing itself lacks the files, stop and review the backup task log before making changes. If these checks do not explain the gap, [ask for help](/#consult).
 
 ![A Synology backup task and a restored sample folder](/images/service-detail-960.webp "Synology backup restore verification")
-
-[Ask for help](/#consult).

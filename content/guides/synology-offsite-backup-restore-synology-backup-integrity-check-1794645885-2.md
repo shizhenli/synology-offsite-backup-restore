@@ -27,8 +27,6 @@ Create a small test share with one known file, back it up to the same offsite va
 ## Recovery and rollback note
 Do not delete the vault. If the test passes, open the original task and use the option to re-index or repair the backup database, then rerun the check. If repair is unavailable, restore the last known good version to a spare folder before starting a fresh backup. Keep the old vault until the new one verifies.
 
-If the **synology backup integrity check** still fails after these steps,
+If the **synology backup integrity check** still fails after these steps, [ask for help](/#consult) with the exact log text and timestamps.
 
 ![A Synology backup task and a restored sample folder](/images/service-detail-960.webp "Synology backup restore verification")
-
-[Ask for help](/#consult) with the exact log text and timestamps.

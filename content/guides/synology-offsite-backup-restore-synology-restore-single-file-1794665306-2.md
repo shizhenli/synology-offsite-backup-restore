@@ -35,10 +35,8 @@ Restore a different, small file from the same folder to a new empty folder. If t
 
 Before retrying, note the current backup version. If you restore an older version over live data, keep the existing folder intact until you confirm the file is correct.
 
-For a guided diagnosis of your offsite vault,
+For a guided diagnosis of your offsite vault, [ask for help](/#consult).
 
 ![A Synology backup task and a restored sample folder](/images/service-detail-960.webp "Synology backup restore verification")
-
-[Ask for help](/#consult).
 
 If you need to isolate one item quickly, a **synology restore single file** test to an empty folder is the cleanest check.

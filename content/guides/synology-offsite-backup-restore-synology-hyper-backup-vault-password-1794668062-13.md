@@ -31,8 +31,6 @@ Create a new encrypted backup task to a test folder on the same remote destinati
 
 ## Rollback and Recovery
 
-Before retrying, export the vault configuration from Hyper Backup. If repeated attempts fail, do not delete the vault. Keep the original key file and contact support with the error code. For guided diagnosis of your **synology hyper backup vault password** issue,
+Before retrying, export the vault configuration from Hyper Backup. If repeated attempts fail, do not delete the vault. Keep the original key file and contact support with the error code. For guided diagnosis of your **synology hyper backup vault password** issue, [ask for help](/#consult).
 
 ![A Synology backup task and a restored sample folder](/images/service-detail-960.webp "Synology backup restore verification")
-
-[Ask for help](/#consult).

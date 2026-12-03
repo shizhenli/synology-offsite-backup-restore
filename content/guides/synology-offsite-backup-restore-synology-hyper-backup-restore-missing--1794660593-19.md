@@ -29,8 +29,6 @@ Create a small test folder with a known file on the source, back it up, then res
 
 ## Rollback and recovery note
 
-Before retrying, do not delete the existing target data. Restore to a new shared folder to compare results. If the integrity check fails, contact support before overwriting anything. For a guided diagnosis of your **synology hyper backup restore missing files** case,
+Before retrying, do not delete the existing target data. Restore to a new shared folder to compare results. If the integrity check fails, contact support before overwriting anything. For a guided diagnosis of your **synology hyper backup restore missing files** case, [ask for help](/#consult).
 
 ![A Synology backup task and a restored sample folder](/images/service-detail-960.webp "Synology backup restore verification")
-
-[Ask for help](/#consult).

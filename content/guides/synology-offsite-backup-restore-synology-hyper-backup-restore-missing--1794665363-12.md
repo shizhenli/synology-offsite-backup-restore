@@ -33,8 +33,6 @@ Before restoring again, use Hyper Backup's backup explorer to browse the vault c
 
 Do not overwrite the existing target share until you have confirmed the correct version and scope. Restore to a new folder first, verify the files, then replace the old copy. If the explorer shows files missing from the vault itself, the backup task needs attention before any further restore.
 
-If the explorer and target still disagree after these checks,
+If the explorer and target still disagree after these checks, [ask for help](/#consult) with the version timestamp and a sample filename.
 
 ![A Synology backup task and a restored sample folder](/images/service-detail-960.webp "Synology backup restore verification")
-
-[Ask for help](/#consult) with the version timestamp and a sample filename.

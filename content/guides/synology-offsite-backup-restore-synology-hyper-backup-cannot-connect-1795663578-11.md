@@ -33,10 +33,8 @@ Create a small test backup task to the same vault using the same credentials. If
 
 ## Rollback Note
 
-Before recreating the task, export its settings. If a new task fails, restore the previous configuration to avoid losing the backup schedule. For guided diagnosis,
+Before recreating the task, export its settings. If a new task fails, restore the previous configuration to avoid losing the backup schedule. For guided diagnosis, [ask for help](/#consult).
 
 ![A Synology backup task and a restored sample folder](/images/service-detail-960.webp "Synology backup restore verification")
-
-[Ask for help](/#consult).
 
 If the **synology hyper backup cannot connect** error persists after these checks, capture the exact error code and timestamp, then review the vault logs.

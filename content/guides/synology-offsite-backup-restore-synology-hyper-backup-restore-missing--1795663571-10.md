@@ -35,8 +35,6 @@ Restore a single known-missing file to a temporary folder using Hyper Backup Exp
 
 Do not delete the existing target data or overwrite the vault. Restore into a new folder first, compare contents, then replace only after verification. If the index shows the files absent, preserve the current vault and consult before pruning versions.
 
-If these checks leave the gap unexplained,
+If these checks leave the gap unexplained, [ask for help](/#consult).
 
 ![A Synology backup task and a restored sample folder](/images/service-detail-960.webp "Synology backup restore verification")
-
-[Ask for help](/#consult).

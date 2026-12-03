@@ -30,8 +30,6 @@ Create a new temporary Hyper Backup task to the same vault with a small test fol
 ## Rollback note
 Before changing credentials or recreating tasks, export the current task configuration. If a change makes things worse, restore the exported settings and re-enable the original task.
 
-If these checks do not resolve it,
+If these checks do not resolve it, [ask for help](/#consult) with your logs and network test results.
 
 ![A Synology backup task and a restored sample folder](/images/service-detail-960.webp "Synology backup restore verification")
-
-[Ask for help](/#consult) with your logs and network test results.

@@ -29,8 +29,6 @@ After restoring to the test share, open a few files and compare their timestamps
 
 ## Rollback note
 
-Before any overwrite, rename the live share rather than deleting it. If the restore produces unexpected results, rename the restored share aside and rename the original back. Keep the offsite vault untouched until you confirm the outcome. If the conflict persists or the version list looks inconsistent,
+Before any overwrite, rename the live share rather than deleting it. If the restore produces unexpected results, rename the restored share aside and rename the original back. Keep the offsite vault untouched until you confirm the outcome. If the conflict persists or the version list looks inconsistent, [ask for help](/#consult) before making further changes.
 
 ![A Synology backup task and a restored sample folder](/images/service-detail-960.webp "Synology backup restore verification")
-
-[Ask for help](/#consult) before making further changes.

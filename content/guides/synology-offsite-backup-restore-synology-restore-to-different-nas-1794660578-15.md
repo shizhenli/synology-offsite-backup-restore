@@ -29,8 +29,6 @@ Create a small test share on the target, restore a single known folder from the 
 
 ## Rollback and recovery note
 
-Before retrying, rename the incomplete target share rather than deleting it, so you can compare or roll back. Then restore again to a new share name. If files still go missing,
+Before retrying, rename the incomplete target share rather than deleting it, so you can compare or roll back. Then restore again to a new share name. If files still go missing, [ask for help](/#consult) with the restore log and folder comparison. For a **synology restore to different nas**, verifying scope and permissions first prevents repeated incomplete restores.
 
 ![A Synology backup task and a restored sample folder](/images/service-detail-960.webp "Synology backup restore verification")
-
-[Ask for help](/#consult) with the restore log and folder comparison. For a **synology restore to different nas**, verifying scope and permissions first prevents repeated incomplete restores.

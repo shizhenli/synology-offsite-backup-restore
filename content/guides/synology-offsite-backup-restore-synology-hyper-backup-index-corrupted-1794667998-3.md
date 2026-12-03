@@ -27,8 +27,6 @@ Create a new Hyper Backup task pointing to the same remote vault but do not enab
 
 If the index is corrupted, do not delete the vault. Instead, use Hyper Backup's version list to restore a previous backup version to a temporary local folder. Verify that the restored files open correctly. If the restore succeeds, you can then recreate the backup task to the same vault, which rebuilds the index. Keep the old vault intact until the new backup completes successfully.
 
-If these steps do not resolve the integrity check failure,
+If these steps do not resolve the integrity check failure, [ask for help](/#consult) for a guided diagnosis of your offsite vault.
 
 ![A Synology backup task and a restored sample folder](/images/service-detail-960.webp "Synology backup restore verification")
-
-[Ask for help](/#consult) for a guided diagnosis of your offsite vault.

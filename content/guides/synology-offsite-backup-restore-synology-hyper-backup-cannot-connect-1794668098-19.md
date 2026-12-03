@@ -30,8 +30,6 @@ Create a small test backup task to the same vault using a single folder. If it c
 ## Rollback and recovery
 Before changing settings, export the task configuration. If a change makes things worse, restore the previous configuration and re-enable the original task. Keep a local backup of the vault index if possible.
 
-If these steps do not resolve it,
+If these steps do not resolve it, [ask for help](/#consult) with your log excerpts.
 
 ![A Synology backup task and a restored sample folder](/images/service-detail-960.webp "Synology backup restore verification")
-
-[Ask for help](/#consult) with your log excerpts.

@@ -29,8 +29,6 @@ Create a small test restore to a temporary folder using the same credential. If 
 
 ## Rollback and recovery
 
-Before changing anything, export the current backup configuration. If you must recreate the task, keep the existing vault untouched until a test restore succeeds. If no matching key exists, the encrypted backup cannot be opened; preserve it and seek recovery options rather than deleting it. For controlled diagnosis,
+Before changing anything, export the current backup configuration. If you must recreate the task, keep the existing vault untouched until a test restore succeeds. If no matching key exists, the encrypted backup cannot be opened; preserve it and seek recovery options rather than deleting it. For controlled diagnosis, [ask for help](/#consult).
 
 ![A Synology backup task and a restored sample folder](/images/service-detail-960.webp "Synology backup restore verification")
-
-[Ask for help](/#consult).

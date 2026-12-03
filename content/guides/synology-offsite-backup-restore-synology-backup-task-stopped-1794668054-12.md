@@ -29,8 +29,6 @@ After freeing space by adjusting rotation or moving unrelated data off the desti
 
 ## Recovery note
 
-If you deleted vault data manually, the next backup may fail integrity checks. Restore the most recent known-good version before resuming, and keep the previous version until one clean run completes. For a guided review of a **synology backup task stopped** by space limits,
+If you deleted vault data manually, the next backup may fail integrity checks. Restore the most recent known-good version before resuming, and keep the previous version until one clean run completes. For a guided review of a **synology backup task stopped** by space limits, [ask for help](/#consult).
 
 ![A Synology backup task and a restored sample folder](/images/service-detail-960.webp "Synology backup restore verification")
-
-[Ask for help](/#consult).

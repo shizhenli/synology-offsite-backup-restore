@@ -31,8 +31,6 @@ Create a small test file in the source share, run a new backup, then restore tha
 
 Before retrying, note the current target folder contents. If a partial restore created duplicate or renamed folders, remove only those new folders after confirming they are not needed. Do not delete existing target data.
 
-For a controlled diagnosis of this **synology restore to different nas** gap,
+For a controlled diagnosis of this **synology restore to different nas** gap, [ask for help](/#consult).
 
 ![A Synology backup task and a restored sample folder](/images/service-detail-960.webp "Synology backup restore verification")
-
-[Ask for help](/#consult).

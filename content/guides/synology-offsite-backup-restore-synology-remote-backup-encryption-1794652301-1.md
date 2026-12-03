@@ -29,8 +29,6 @@ Create a small test backup to the same remote destination with a new encryption 
 
 ## Rollback and recovery
 
-Do not delete the vault. Keep the rejected key recorded, then try the previous key if the task was re-encrypted. If no key works, the vault cannot be opened without the original key; recover data from another backup copy or the source NAS. For a controlled diagnosis of your **synology remote backup encryption** setup,
+Do not delete the vault. Keep the rejected key recorded, then try the previous key if the task was re-encrypted. If no key works, the vault cannot be opened without the original key; recover data from another backup copy or the source NAS. For a controlled diagnosis of your **synology remote backup encryption** setup, [ask for help](/#consult).
 
 ![A Synology backup task and a restored sample folder](/images/service-detail-960.webp "Synology backup restore verification")
-
-[Ask for help](/#consult).

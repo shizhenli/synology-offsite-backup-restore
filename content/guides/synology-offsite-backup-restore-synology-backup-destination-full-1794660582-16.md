@@ -29,10 +29,8 @@ After freeing space or adjusting retention, run the task manually and watch the 
 
 ## Rollback and recovery note
 
-Before deleting old versions to free space, confirm you can restore a recent file from the offsite vault. If space was freed by removing versions, keep at least one verified restore point. If the task remains blocked, capture the exact log message before making further changes. For guided diagnosis,
+Before deleting old versions to free space, confirm you can restore a recent file from the offsite vault. If space was freed by removing versions, keep at least one verified restore point. If the task remains blocked, capture the exact log message before making further changes. For guided diagnosis, [ask for help](/#consult).
 
 ![A Synology backup task and a restored sample folder](/images/service-detail-960.webp "Synology backup restore verification")
-
-[Ask for help](/#consult).
 
 A controlled check of retention, free space, and quota usually resolves a **synology backup destination full** condition without risking your restore points.

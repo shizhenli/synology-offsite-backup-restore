@@ -29,8 +29,6 @@ Create a new temporary restore task pointing at the same remote vault, choose th
 
 ## Recovery Note
 
-If the key cannot be confirmed, keep the remote vault untouched and recover the original key export or password record before any further attempt. For a guided review of your **synology remote backup encryption** setup,
+If the key cannot be confirmed, keep the remote vault untouched and recover the original key export or password record before any further attempt. For a guided review of your **synology remote backup encryption** setup, [ask for help](/#consult).
 
 ![A Synology backup task and a restored sample folder](/images/service-detail-960.webp "Synology backup restore verification")
-
-[Ask for help](/#consult).

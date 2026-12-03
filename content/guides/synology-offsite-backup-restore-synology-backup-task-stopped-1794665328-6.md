@@ -29,8 +29,6 @@ After freeing space or adjusting retention, run the task manually and watch the 
 
 ## Rollback and recovery note
 
-If you must delete old versions to free space, export the task configuration first. Keep at least one known-good version so you can restore if the next backup fails. For guided diagnosis,
+If you must delete old versions to free space, export the task configuration first. Keep at least one known-good version so you can restore if the next backup fails. For guided diagnosis, [ask for help](/#consult).
 
 ![A Synology backup task and a restored sample folder](/images/service-detail-960.webp "Synology backup restore verification")
-
-[Ask for help](/#consult).

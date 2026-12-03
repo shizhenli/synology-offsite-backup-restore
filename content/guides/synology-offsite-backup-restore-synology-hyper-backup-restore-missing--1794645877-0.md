@@ -31,8 +31,6 @@ Restore a single known-missing file to a new test share using the same version. 
 
 Before re-running a restore over existing data, rename the current target folder rather than overwriting it, so you can roll back if the new attempt changes more than expected.
 
-If these checks do not explain the gap,
+If these checks do not explain the gap, [ask for help](/#consult) with the version timestamp and folder tree.
 
 ![A Synology backup task and a restored sample folder](/images/service-detail-960.webp "Synology backup restore verification")
-
-[Ask for help](/#consult) with the version timestamp and folder tree.

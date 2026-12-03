@@ -31,8 +31,6 @@ Temporarily disable the schedule, then run the task manually once. If it stops a
 
 Before deleting versions, export the task configuration. If you reduce retention, keep at least one recent version and verify the next run completes. If the destination volume is genuinely full, add capacity or move the vault to a larger volume, then re-link the task. A **synology backup task stopped** event caused by space will recur until capacity or retention changes.
 
-If these checks do not isolate the cause,
+If these checks do not isolate the cause, [ask for help](/#consult).
 
 ![A Synology backup task and a restored sample folder](/images/service-detail-960.webp "Synology backup restore verification")
-
-[Ask for help](/#consult).

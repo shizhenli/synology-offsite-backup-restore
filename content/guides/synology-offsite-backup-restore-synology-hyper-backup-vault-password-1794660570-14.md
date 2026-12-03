@@ -29,8 +29,6 @@ Create a new encrypted backup job to a test folder using the same password. If t
 
 ## Rollback and Recovery
 
-If the password cannot be recovered, restore from an earlier unencrypted backup or use the original key file if available. Do not delete the vault until you have a verified alternative. For controlled diagnosis,
+If the password cannot be recovered, restore from an earlier unencrypted backup or use the original key file if available. Do not delete the vault until you have a verified alternative. For controlled diagnosis, [ask for help](/#consult).
 
 ![A Synology backup task and a restored sample folder](/images/service-detail-960.webp "Synology backup restore verification")
-
-[Ask for help](/#consult).

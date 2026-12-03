@@ -29,8 +29,6 @@ Free a small amount of space by removing one obsolete backup version through Hyp
 
 ## Rollback and recovery note
 
-Before deleting versions, confirm you can restore a test file from the remaining versions. If space was freed by mistake, restore the deleted version from a local copy or another vault. If the task still fails after these checks,
+Before deleting versions, confirm you can restore a test file from the remaining versions. If space was freed by mistake, restore the deleted version from a local copy or another vault. If the task still fails after these checks, [ask for help](/#consult) before removing more data.
 
 ![A Synology backup task and a restored sample folder](/images/service-detail-960.webp "Synology backup restore verification")
-
-[Ask for help](/#consult) before removing more data.

@@ -35,8 +35,6 @@ Create a new temporary Hyper Backup task to the same remote vault with a small t
 
 Before deleting the original task, export its configuration. If recreating the task, use the same vault and credentials to avoid orphaning existing backup versions. If the remote vault is inaccessible, do not delete local backup data until connectivity is restored.
 
-If these steps do not resolve the connection failure,
+If these steps do not resolve the connection failure, [ask for help](/#consult) for a guided diagnosis.
 
 ![A Synology backup task and a restored sample folder](/images/service-detail-960.webp "Synology backup restore verification")
-
-[Ask for help](/#consult) for a guided diagnosis.

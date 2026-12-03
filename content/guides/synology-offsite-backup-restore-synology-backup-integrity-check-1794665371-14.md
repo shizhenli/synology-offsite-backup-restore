@@ -31,8 +31,6 @@ Create a small test share, back it up to the same offsite vault, and run an inte
 
 For a damaged index, use Hyper Backup's restore to a temporary folder and confirm the expected files are readable before replacing anything. For an incomplete backup, restore the most recent complete version instead of repairing the damaged set. Keep the failed set until the restore is verified, so you can roll back if needed.
 
-If the check still fails after these steps,
+If the check still fails after these steps, [ask for help](/#consult) before deleting the vault. A controlled **synology backup integrity check** diagnosis prevents unnecessary data loss.
 
 ![A Synology backup task and a restored sample folder](/images/service-detail-960.webp "Synology backup restore verification")
-
-[Ask for help](/#consult) before deleting the vault. A controlled **synology backup integrity check** diagnosis prevents unnecessary data loss.
