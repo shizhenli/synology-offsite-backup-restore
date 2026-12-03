@@ -1,7 +1,7 @@
 ---
 title: "Offsite Hyper Backup Restore Completes but Expected Files Are Missing: A Controlled Diagnosis"
 description: "Restore completes but expected files are absent from the target? Diagnose the offsite Hyper Backup restore gap with version, filter, and index checks, then verify with a test restore."
-seo_title: "Synology Hyper Backup Restore Missing Files: Offsite Restore Gap Fix"
+seo_title: "Offsite Hyper Backup Restore Completes but Expected Files Are Missing: A Controlled Diagnosis"
 seo_description: "Restore completes but expected files are absent from the target? Diagnose the offsite Hyper Backup restore gap with version, filter, and index checks, then verify with a test restore."
 keywords:
   - "synology hyper backup restore missing files"

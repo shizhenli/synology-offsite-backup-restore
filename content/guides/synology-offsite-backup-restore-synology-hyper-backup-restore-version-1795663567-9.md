@@ -1,7 +1,7 @@
 ---
 title: "Synology Hyper Backup Restore Version Conflict: When the Restore Cannot Apply"
 description: "A restored version cannot be applied because the live share has newer files. Diagnose the synology hyper backup restore version conflict with exact checks and a verification test."
-seo_title: "Fix Synology Hyper Backup Restore Version Conflict with Live Share"
+seo_title: "Synology Hyper Backup Restore Version Conflict: When the Restore Cannot Apply"
 seo_description: "A restored version cannot be applied because the live share has newer files. Diagnose the synology hyper backup restore version conflict with exact checks and a verification test."
 keywords:
   - "synology hyper backup restore version"

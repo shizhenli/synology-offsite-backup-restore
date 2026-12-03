@@ -1,7 +1,7 @@
 ---
 title: "Synology Remote Backup Encryption: Fix a Rejected Key or Password"
 description: "Troubleshoot a Synology remote backup encryption vault that opens but rejects the key or password, with checks, result interpretation, and a verification test."
-seo_title: "Synology Remote Backup Encryption: Key or Password Rejected"
+seo_title: "Synology Remote Backup Encryption: Fix a Rejected Key or Password"
 seo_description: "Troubleshoot a Synology remote backup encryption vault that opens but rejects the key or password, with checks, result interpretation, and a verification test."
 keywords:
   - "synology remote backup encryption"

@@ -1,7 +1,7 @@
 ---
 title: "Synology Backup Integrity Check: Diagnose a Damaged Index or Incomplete Backup"
 description: "Troubleshoot a Synology offsite Hyper Backup vault when the integrity check reports a damaged index or incomplete backup. Step-by-step diagnosis and recovery."
-seo_title: "Synology Backup Integrity Check Fails: Fix Damaged Index or Incomplete Backup"
+seo_title: "Synology Backup Integrity Check: Diagnose a Damaged Index or Incomplete Backup"
 seo_description: "Troubleshoot a Synology offsite Hyper Backup vault when the integrity check reports a damaged index or incomplete backup. Step-by-step diagnosis and recovery."
 keywords:
   - "synology backup integrity check"

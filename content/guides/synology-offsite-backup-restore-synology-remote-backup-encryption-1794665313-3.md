@@ -1,7 +1,7 @@
 ---
 title: "Synology Remote Backup Encryption: When the Vault Opens but the Key Is Rejected"
 description: "Troubleshoot a Synology offsite Hyper Backup vault that opens but rejects the encryption key or password. Step-by-step checks, verification, and recovery."
-seo_title: "Synology Remote Backup Encryption: Key or Password Rejected"
+seo_title: "Synology Remote Backup Encryption: When the Vault Opens but the Key Is Rejected"
 seo_description: "Troubleshoot a Synology offsite Hyper Backup vault that opens but rejects the encryption key or password. Step-by-step checks, verification, and recovery."
 keywords:
   - "synology remote backup encryption"

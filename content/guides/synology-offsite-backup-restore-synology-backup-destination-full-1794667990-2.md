@@ -1,7 +1,7 @@
 ---
 title: "Synology Backup Destination Full: Diagnose and Recover an Offsite Hyper Backup Task"
 description: "Troubleshoot a Synology offsite Hyper Backup task that stops because the destination is full. Check retention, quotas, and space, then verify and recover safely."
-seo_title: "Synology Backup Destination Full: Fix Offsite Hyper Backup"
+seo_title: "Synology Backup Destination Full: Diagnose and Recover an Offsite Hyper Backup Task"
 seo_description: "Troubleshoot a Synology offsite Hyper Backup task that stops because the destination is full. Check retention, quotas, and space, then verify and recover safely."
 keywords:
   - "synology backup destination full"

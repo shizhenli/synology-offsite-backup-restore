@@ -1,7 +1,7 @@
 ---
 title: "When a Restored Version Won't Apply Because the Live Share Has Newer Files"
 description: "Fix a Synology Hyper Backup version conflict when a restored version cannot be applied because the live share has newer files. Step-by-step diagnosis and safe recovery."
-seo_title: "Synology Hyper Backup Version Conflict: Restore vs Live Share"
+seo_title: "When a Restored Version Won't Apply Because the Live Share Has Newer Files"
 seo_description: "Fix a Synology Hyper Backup version conflict when a restored version cannot be applied because the live share has newer files. Step-by-step diagnosis and safe recovery."
 keywords:
   - "synology hyper backup version conflict"

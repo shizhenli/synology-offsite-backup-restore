@@ -1,7 +1,7 @@
 ---
 title: "Synology Restore to Different NAS: Why Files Are Missing After a Successful Restore"
 description: "Restore completes but files are absent on the target NAS? Diagnose the offsite restore gap with index, filter, and version checks, then verify and roll back safely."
-seo_title: "Synology Restore to Different NAS Missing Files: Fix the Gap"
+seo_title: "Synology Restore to Different NAS: Why Files Are Missing After a Successful Restore"
 seo_description: "Restore completes but files are absent on the target NAS? Diagnose the offsite restore gap with index, filter, and version checks, then verify and roll back safely."
 keywords:
   - "synology restore to different nas"

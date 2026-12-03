@@ -1,7 +1,7 @@
 ---
 title: "Synology Restore Single File Missing After Offsite Restore: Check the Version and Scope"
 description: "Troubleshoot a Synology offsite restore that completes but omits files. Check version scope, filters, and target paths, then verify with a single-file restore test."
-seo_title: "Synology Restore Single File Missing: Fix Offsite Restore Gaps"
+seo_title: "Synology Restore Single File Missing After Offsite Restore: Check the Version and Scope"
 seo_description: "Troubleshoot a Synology offsite restore that completes but omits files. Check version scope, filters, and target paths, then verify with a single-file restore test."
 keywords:
   - "synology restore single file"

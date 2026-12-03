@@ -1,7 +1,7 @@
 ---
 title: "Synology Hyper Backup Index Corrupted: Diagnose the Integrity Check Failure"
 description: "Troubleshoot a Synology Hyper Backup integrity check that reports a damaged index or incomplete backup. Follow step-by-step checks to diagnose the corrupted index and restore confidence in your offsite vault."
-seo_title: "Fix Synology Hyper Backup Index Corrupted Integrity Check"
+seo_title: "Synology Hyper Backup Index Corrupted: Diagnose the Integrity Check Failure"
 seo_description: "Troubleshoot a Synology Hyper Backup integrity check that reports a damaged index or incomplete backup. Follow step-by-step checks to diagnose the corrupted index and restore confidence in your offsite vault."
 keywords:
   - "synology hyper backup index corrupted"

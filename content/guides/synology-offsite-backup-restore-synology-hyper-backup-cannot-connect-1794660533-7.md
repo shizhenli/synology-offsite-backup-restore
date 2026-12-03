@@ -1,7 +1,7 @@
 ---
 title: "Hyper Backup Task Fails to Connect: Diagnose the Offsite Vault Link"
 description: "Troubleshoot a Synology Hyper Backup task that fails to connect to an offsite vault. Check network, credentials, and service status, then verify with a test."
-seo_title: "Fix Synology Hyper Backup Cannot Connect to Offsite Vault"
+seo_title: "Hyper Backup Task Fails to Connect: Diagnose the Offsite Vault Link"
 seo_description: "Troubleshoot a Synology Hyper Backup task that fails to connect to an offsite vault. Check network, credentials, and service status, then verify with a test."
 keywords:
   - "synology hyper backup cannot connect"

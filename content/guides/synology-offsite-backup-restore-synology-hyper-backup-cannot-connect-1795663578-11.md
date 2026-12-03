@@ -1,7 +1,7 @@
 ---
 title: "Synology Hyper Backup Cannot Connect: Diagnose the Remote Vault Failure"
 description: "Troubleshoot a Synology Hyper Backup task that fails to connect to an offsite vault. Check network, credentials, and service status with clear steps and a verification test."
-seo_title: "Fix Synology Hyper Backup Cannot Connect to Offsite Vault"
+seo_title: "Synology Hyper Backup Cannot Connect: Diagnose the Remote Vault Failure"
 seo_description: "Troubleshoot a Synology Hyper Backup task that fails to connect to an offsite vault. Check network, credentials, and service status with clear steps and a verification test."
 keywords:
   - "synology hyper backup cannot connect"

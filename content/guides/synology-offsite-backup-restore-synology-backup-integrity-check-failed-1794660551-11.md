@@ -1,7 +1,7 @@
 ---
 title: "Synology Backup Integrity Check Failed: Isolate a Damaged Index Before You Restore"
 description: "Fix a Synology backup integrity check failure on an offsite Hyper Backup vault. Isolate a damaged index or incomplete backup with targeted checks and a safe verification test."
-seo_title: "Synology Backup Integrity Check Failed: Diagnose a Damaged Index"
+seo_title: "Synology Backup Integrity Check Failed: Isolate a Damaged Index Before You Restore"
 seo_description: "Fix a Synology backup integrity check failure on an offsite Hyper Backup vault. Isolate a damaged index or incomplete backup with targeted checks and a safe verification test."
 keywords:
   - "synology backup integrity check failed"

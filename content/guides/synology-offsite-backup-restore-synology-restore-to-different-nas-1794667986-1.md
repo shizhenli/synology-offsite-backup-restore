@@ -1,7 +1,7 @@
 ---
 title: "Synology Restore to Different NAS: Why Files Are Missing After Offsite Restore"
 description: "Restore completes but files are absent on the target NAS? Diagnose the offsite restore gap with version selection, share mapping, and a verification test."
-seo_title: "Synology Restore to Different NAS Missing Files: Fix the Gap"
+seo_title: "Synology Restore to Different NAS: Why Files Are Missing After Offsite Restore"
 seo_description: "Restore completes but files are absent on the target NAS? Diagnose the offsite restore gap with version selection, share mapping, and a verification test."
 keywords:
   - "synology restore to different nas"

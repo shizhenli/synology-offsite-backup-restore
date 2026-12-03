@@ -1,7 +1,7 @@
 ---
 title: "Synology Restore Single File Missing from Offsite Backup: Diagnose the Gap"
 description: "Troubleshoot a Synology offsite restore that completes but omits expected files. Learn checks, interpretation, and a verification test to confirm the missing file issue."
-seo_title: "Synology Restore Single File Missing: Fix Offsite Restore Gaps"
+seo_title: "Synology Restore Single File Missing from Offsite Backup: Diagnose the Gap"
 seo_description: "Troubleshoot a Synology offsite restore that completes but omits expected files. Learn checks, interpretation, and a verification test to confirm the missing file issue."
 keywords:
   - "synology restore single file"

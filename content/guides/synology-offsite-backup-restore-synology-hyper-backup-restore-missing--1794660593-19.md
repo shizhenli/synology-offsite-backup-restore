@@ -1,7 +1,7 @@
 ---
 title: "Synology Hyper Backup Restore Missing Files: Fix the Offsite Restore Gap"
 description: "Restore completes but files are missing from your Synology offsite Hyper Backup? Follow these checks to diagnose and fix the restore gap."
-seo_title: "Synology Hyper Backup Restore Missing Files: Offsite Restore Gap Fix"
+seo_title: "Synology Hyper Backup Restore Missing Files: Fix the Offsite Restore Gap"
 seo_description: "Restore completes but files are missing from your Synology offsite Hyper Backup? Follow these checks to diagnose and fix the restore gap."
 keywords:
   - "synology hyper backup restore missing files"

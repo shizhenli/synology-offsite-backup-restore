@@ -1,7 +1,7 @@
 ---
 title: "Resolving Synology Hyper Backup Restore Version Conflicts with a Live Share"
 description: "Troubleshoot a Synology Hyper Backup restore version conflict when the live share has newer files. Follow checks, interpretation, and a verification test."
-seo_title: "Synology Hyper Backup Restore Version Conflict: Fix Live Share Mismatch"
+seo_title: "Resolving Synology Hyper Backup Restore Version Conflicts with a Live Share"
 seo_description: "Troubleshoot a Synology Hyper Backup restore version conflict when the live share has newer files. Follow checks, interpretation, and a verification test."
 keywords:
   - "synology hyper backup restore version"
